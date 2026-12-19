@@ -514,6 +514,28 @@ else
 fi
 
 # ============================================================
+# HERDR APP
+# ============================================================
+
+print_header "CONFIGURING HERDR APP"
+
+HERDR_APP_SOURCE="$DOTFILES_DIR/macOS/configs/herdr-app"
+HERDR_APP_DEST="$CONFIG_DIR/herdr-app"
+
+if [[ -d "$HERDR_APP_SOURCE" ]]; then
+
+    link_config \
+        "$HERDR_APP_SOURCE" \
+        "$HERDR_APP_DEST"
+
+else
+
+    print_warning "Herdr app config not found:"
+    printf '  %s\n' "$HERDR_APP_SOURCE"
+
+fi
+
+# ============================================================
 # EXTERNAL SSD LINKS
 # ============================================================
 

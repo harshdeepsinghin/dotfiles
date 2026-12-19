@@ -1,0 +1,35 @@
+# Herdr writes this folder itself. Track only the hand-made config below.
+/*
+!/.gitignore
+!/AGENTS.local.md
+!/settings.json
+!/keys.json
+
+# Custom layouts only (plus the saved clicks / theme pick for `better`)
+!/layouts/
+/layouts/*
+!/layouts/better.json
+!/layouts/herdr.json
+!/layouts/.state/
+/layouts/.state/*
+!/layouts/.state/better.json
+
+# Custom themes only
+!/themes/
+/themes/*
+!/themes/claude-light.json
+!/themes/catppuccin-latte.json
+!/themes/latte-soft.json
+!/themes/pastel-light.json
+
+# Custom mods only (everything inside them is tracked)
+!/mods/
+/mods/*
+!/mods/better-sidebar/
+!/mods/better-tabs/
+
+# Generated / local inside custom mods
+**/gpui-kit.d.ts
+**/jsconfig.json
+.DS_Store
+*.bak*

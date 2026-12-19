@@ -101,6 +101,9 @@ ln -s ~/gitrepos/dotfiles/macOS/configs/aerospace ~/.config/
 rm -rf ~/.config/raycast
 ln -s ~/gitrepos/dotfiles/macOS/configs/raycast/ ~/.config/raycast
 
+rm -rf ~/.config/herdr-app
+ln -s ~/gitrepos/dotfiles/macOS/configs/herdr-app ~/.config/herdr-app
+
 echo """
 
 +-+-+-+-+-+-+-+-+-+ +-+-+-+-+-+-+-+-+-+
